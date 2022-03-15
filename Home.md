@@ -1,4 +1,4 @@
-# Welcome to the Google Cloud Text to Speech Web App wiki!.
+Welcome to the Google Cloud Text to Speech Web App wiki!.
 
 ***
 
